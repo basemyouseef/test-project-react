@@ -1,0 +1,92 @@
+:root{
+  --main_color:#0090f0;
+  --p_color:#7b7b7b;
+  --bg_color:#f3f3f3;
+  --white_color:#fff;
+  --color_heading:#253237;
+  --border_color:#d6d6d6d5;
+  --back_ground:rgb(198, 8, 8);
+  --main-transition:0.3s ;
+  --padding-top:100px;
+  --padding-button:100px;
+  --section-bacground:#ececec;
+}
+.Services{
+    padding-bottom: var(--padding-button);
+    padding-top: var(--padding-top);
+    background-color: var(--section-bacground);
+}
+
+.Services .row{
+    display: grid;
+    grid-template-columns: repeat(auto-fill,minmax(300px,1fr));
+}
+.Services .row .box{
+    background-color: var(--white_color);
+
+    box-shadow: 0 12px 20px 0 rgb(0 0 0 / 13%), 0 2px 4px 0 rgb(0 0 0 / 12%);
+    position: relative;
+    transition: var(--main-transition);
+    counter-increment: services;
+}
+
+.Services .row .box:hover{
+    transform:translatey(-10px) ;
+}
+.Services .row .box::before{
+    position: absolute;
+    content: "";
+    background-color: var(--main_color);
+    height: 3px;
+    width: 0;
+    top: -3px;
+    left: 50%;
+    transform: translatex(-50%);
+    transition: var(--main-transition);
+}
+.Services .row .box:hover::before{
+    width: 100%;
+}
+.Services .row .box  h3{
+    margin: 30px auto;
+    color: var(--main_color);
+    font-size: 25px;
+        display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.Services .row .box .infom{
+padding: 15px;
+    position: relative;
+    background-color: #ece9e9;
+    text-align: right !important
+}
+.Services .row .box .infom::before{
+    position: absolute;
+    content: "0" counter(services);
+    left: 0;
+    top: 0;
+    background-color: var(--main_color);
+    height: 100%;
+    width: 80px;
+    padding-right: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+
+}
+.Services .row .box .infom::after{
+position: absolute;
+content: "";
+top: 0;
+left: 50px;
+background-color: #b3b2b2;
+height: 100%;
+width: 50px;
+transform: skewX(-20deg);
+}
+.Services .row .box .infom a{
+color: var(--main_color);
+}

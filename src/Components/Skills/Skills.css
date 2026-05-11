@@ -1,0 +1,51 @@
+:root{
+  --main_color:#0090f0;
+  --p_color:#7b7b7b;
+  --bg_color:#f3f3f3;
+  --white_color:#fff;
+  --color_heading:#253237;
+  --border_color:#d6d6d6d5;
+  --back_ground:rgb(198, 8, 8);
+  --main-transition:0.3s ;
+  --padding-top:100px;
+  --padding-button:100px;
+  --section-bacground:#ececec;
+}
+.Skills{
+    padding-bottom: var(--padding-button);
+    padding-top: var(--padding-button);
+}
+.Skills .container{
+    display: flex;
+    align-items: center;
+    justify-content:space-between ;
+}
+@media (max-width:991px) {
+    .Skills .container img{
+        display: none;
+    }
+}
+.Skills .container .Skills{
+    flex: 1;
+}
+.Skills .container .Skill h2{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.Skills .container .Skill h2>span{
+    font-size: 15px;
+    color: var(--main_color);
+    border: 2px solid var(--border_color);
+}
+.Skills .container .Skill .porgress{
+    background-color: #ebe9e9;
+    height: 30px ;
+    position: relative;
+}
+.Skills .container .Skill .porgress span{
+    position: absolute;
+    background-color: #0090f0;
+    left: 0;
+    height: 30px;
+}
