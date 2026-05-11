@@ -11,7 +11,6 @@ function App() {
         <CssBaseline />
         <div className="App">
             <Home/>
-
           <Outlet />
         </div>
       </ThemeProvider>
